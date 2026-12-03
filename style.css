@@ -1,0 +1,69 @@
+.name{
+
+    color: white;
+    background-color: rgb(6, 36, 134);
+}
+a{
+    color: aliceblue;
+}
+.man{
+    width: 15%;
+    float: left;
+}
+
+ span{
+
+    color: blue;
+
+}
+.clear{
+
+    clear: both;
+
+}
+.about-me h2{
+
+    color: rgb(29, 29, 172);
+}
+button{
+
+
+    color:rgb(255, 255, 255) ;
+    background-color: blue;
+
+}
+.about-me{
+
+   background-color: rgb(235, 235, 235); 
+}
+.title-skills{
+
+    color: rgb(6, 6, 151);
+}
+.my-skills div{
+background-color: rgb(235, 227, 227);
+    float: left;
+    width: 25%;
+}
+.my-skills h3{
+
+color: rgb(0, 0, 245);
+}
+.experience img{
+
+    float: left;
+    width: 10%;
+}
+.experience-title{
+
+    color: rgb(16, 16, 167);
+}
+.contact{
+
+    color: white;
+    background-color: rgb(20, 20, 97);
+}
+.footer{
+color: white;
+    background-color: rgb(2, 2, 29);
+}
